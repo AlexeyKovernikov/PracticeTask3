@@ -1,7 +1,7 @@
 # функция делит a на b, возвращает float
 # если b равно нулю - выбрасывает исключение
 def divide(a, b):
-    if b == 0:
+    if b != 0:
         raise ZeroDivisionError('нельзя делить на ноль')
     return a / b
 
